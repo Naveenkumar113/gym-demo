@@ -81,29 +81,29 @@ export default function HeroSection() {
   const frameTransform = `perspective(1200px) rotateX(${mouseTilt.rx.toFixed(2)}deg) rotateY(${mouseTilt.ry.toFixed(2)}deg) translate3d(0, ${(-parallaxOffset).toFixed(1)}px, 0)`;
 
   return (
-    <section id="top" className="hero-section">
+    <section id="top" className="hero-section py-3 py-lg-5">
       <div className="container">
-        <div className="row align-items-center gy-5">
-          {/* Left Column: Offer & Copy */}
-          <div className="col-lg-6">
-            <div className="eyebrow-pill mb-3">
+        <div className="row align-items-center gy-3 gy-lg-5">
+          {/* Text & CTA Column (Second on Mobile/Tablet, Left on Desktop) */}
+          <div className="col-lg-6 order-2 order-lg-1">
+            <div className="eyebrow-pill mb-2 mb-lg-3">
               <Sparkles size={15} />
               <span>Velachery&apos;s Premier Fitness Club • New Year 2027</span>
             </div>
 
-            <h1 className="hero-headline mb-3">
+            <h1 className="hero-headline mb-2 mb-lg-3">
               Transform Your Body{' '}
               <span className="text-gradient-blue">This New Year</span> in Chennai
             </h1>
 
-            <p className="lead text-secondary fw-normal mb-4" style={{ fontSize: '1.1rem', lineHeight: 1.65 }}>
+            <p className="lead text-secondary fw-normal mb-3 mb-lg-4 hero-subtext">
               Train at <strong>IRONPULSE FITNESS — CHENNAI</strong> on 100 Feet Road, Velachery.
               World-class strength machines, certified transformation coaches, high-energy CrossFit
               turf, and results built for Chennai&apos;s busiest professionals.
             </p>
 
             {/* Primary CTAs */}
-            <div className="d-flex flex-wrap align-items-center gap-3 mb-4">
+            <div className="d-flex flex-wrap align-items-center gap-2 gap-sm-3 mb-3 mb-lg-4">
               <a
                 href="#contact"
                 className="btn btn-ip-primary btn-glow-cta d-inline-flex align-items-center gap-2"
@@ -122,7 +122,7 @@ export default function HeroSection() {
             </div>
 
             {/* Quick Proof Bar */}
-            <div className="d-flex flex-wrap gap-3 text-secondary small fw-semibold mb-4">
+            <div className="d-flex flex-wrap gap-3 text-secondary small fw-semibold mb-3 mb-lg-4">
               <span className="d-inline-flex align-items-center gap-1">
                 <MapPin size={15} className="text-primary" />
                 100 Feet Road, Velachery
@@ -148,7 +148,7 @@ export default function HeroSection() {
                   </p>
                 </div>
 
-                <div className="d-flex align-items-center gap-2 flex-shrink-0" aria-label="New Year offer countdown timer">
+                <div className="countdown-group d-flex align-items-center gap-2 flex-shrink-0 justify-content-between justify-content-sm-end" aria-label="New Year offer countdown timer">
                   {[
                     { label: 'Days', value: timeLeft.days },
                     { label: 'Hrs', value: timeLeft.hours },
@@ -165,8 +165,8 @@ export default function HeroSection() {
             </div>
           </div>
 
-          {/* Right Column: 3D Framed Hero Image + Parallax Floating Glass Badges */}
-          <div className="col-lg-6">
+          {/* Hero Image Column (First on Mobile/Tablet, Right on Desktop) */}
+          <div className="col-lg-6 order-1 order-lg-2">
             <div
               className="hero-3d-stage"
               onMouseMove={handleStageMove}
@@ -184,8 +184,27 @@ export default function HeroSection() {
                     alt={GYM_IMAGES.hero.alt}
                     loading="eager"
                   />
+
+                  {/* Mobile/Tablet Translucent Light-Blue/White Glass Overlay Badge */}
+                  <div className="hero-mobile-glass-badge d-lg-none">
+                    <div className="d-flex flex-wrap align-items-center justify-content-between gap-2">
+                      <div>
+                        <div className="hero-glass-offer">
+                          NEW YEAR 2027 OFFER • FLAT 30% OFF
+                        </div>
+                        <div className="hero-glass-sub">
+                          100 Feet Road, Velachery • Free Body Assessment
+                        </div>
+                      </div>
+                      <div className="hero-glass-rating">
+                        <Star size={14} fill="#f59e0b" color="#f59e0b" />
+                        <span>4.9★ Rated in Chennai</span>
+                      </div>
+                    </div>
+                  </div>
                 </div>
-                <div className="d-flex align-items-center justify-content-between px-3 pt-3 pb-2">
+
+                <div className="d-none d-lg-flex align-items-center justify-content-between px-3 pt-3 pb-2">
                   <div>
                     <div className="fw-bold small text-dark">{GYM_IMAGES.hero.caption}</div>
                     <div className="text-muted" style={{ fontSize: '0.76rem' }}>
@@ -198,7 +217,7 @@ export default function HeroSection() {
                 </div>
               </div>
 
-              <div className="hero-mobile-badges">
+              <div className="hero-mobile-badges d-none d-lg-block">
                 {/* Floating Badge 1 */}
                 <div
                   className="hero-float-badge badge-float-top"
