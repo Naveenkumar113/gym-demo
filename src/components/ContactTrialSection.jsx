@@ -51,7 +51,7 @@ export default function ContactTrialSection({ selectedGoal }) {
     setErrorMsg('');
 
     const whatsappText =
-      `🔥 *NEW FREE TRIAL LEAD — IRONPULSE FITNESS CHENNAI* 🔥\n\n` +
+      `🔥 *NEW FREE TRIAL LEAD — GYM DEMO CHENNAI* 🔥\n\n` +
       `• *Name:* ${trimmedName}\n` +
       `• *Mobile:* ${mobile.trim()}\n` +
       `• *Fitness Goal:* ${goal}\n` +
@@ -296,7 +296,7 @@ export default function ContactTrialSection({ selectedGoal }) {
                     </span>
 
                     <h3 className="h3 fw-bold mb-2">
-                      Welcome to IRONPULSE, {submittedLead.name}!
+                      Welcome to GYM DEMO, {submittedLead.name}!
                     </h3>
                     <p className="text-secondary mb-4 mx-auto" style={{ maxWidth: 460 }}>
                       Your <strong>{submittedLead.goal}</strong> trial pass for the{' '}

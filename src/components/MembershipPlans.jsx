@@ -23,7 +23,7 @@ export default function MembershipPlans() {
         <div className="row g-4 align-items-stretch">
           {MEMBERSHIP_PLANS.map((plan, idx) => {
             const waUrl = buildWhatsAppUrl(
-              `Hi IRONPULSE FITNESS — CHENNAI! I want to join the "${plan.tier}" (${plan.price} ${plan.period}). Please share the New Year 2027 onboarding details.`
+              `Hi GYM DEMO — CHENNAI! I want to join the "${plan.tier}" (${plan.price} ${plan.period}). Please share the New Year 2027 onboarding details.`
             );
 
             return (

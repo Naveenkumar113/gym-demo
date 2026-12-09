@@ -97,7 +97,7 @@ export default function HeroSection() {
             </h1>
 
             <p className="lead text-secondary fw-normal mb-3 mb-lg-4 hero-subtext">
-              Train at <strong>IRONPULSE FITNESS — CHENNAI</strong> on 100 Feet Road, Velachery.
+              Train at <strong>GYM DEMO — CHENNAI</strong> on 100 Feet Road, Velachery.
               World-class strength machines, certified transformation coaches, high-energy CrossFit
               turf, and results built for Chennai&apos;s busiest professionals.
             </p>

@@ -38,7 +38,7 @@ export default function Navbar() {
             </span>
             <span className="d-flex flex-column lh-1">
               <span className="font-display fw-bold fs-5 text-dark" style={{ fontWeight: 800 }}>
-                IRONPULSE <span style={{ color: 'var(--ip-blue)' }}>CHENNAI</span>
+                GYM DEMO <span style={{ color: 'var(--ip-blue)' }}>CHENNAI</span>
               </span>
               <small className="text-muted fw-semibold" style={{ fontSize: '0.7rem' }}>
                 Velachery • 100 Feet Road

@@ -14,7 +14,7 @@ export default function App() {
   const [selectedGoal, setSelectedGoal] = useState('Weight Loss');
 
   const quickWhatsAppUrl = buildWhatsAppUrl(
-    'Hi IRONPULSE FITNESS — CHENNAI! I would like to know more about the New Year 2027 Offer & Free Trial at Velachery.'
+    'Hi GYM DEMO — CHENNAI! I would like to know more about the New Year 2027 Offer & Free Trial at Velachery.'
   );
 
   return (
@@ -38,7 +38,7 @@ export default function App() {
         target="_blank"
         rel="noopener noreferrer"
         className="floating-wa-btn"
-        aria-label="Chat with IRONPULSE FITNESS CHENNAI on WhatsApp"
+        aria-label="Chat with GYM DEMO CHENNAI on WhatsApp"
       >
         <MessageCircle size={20} />
         <span className="d-none d-sm-inline">WhatsApp Us</span>

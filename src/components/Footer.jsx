@@ -12,7 +12,7 @@ export default function Footer() {
                 <Dumbbell size={20} />
               </span>
               <span className="font-display fw-bold fs-5 text-dark">
-                IRONPULSE FITNESS — <span style={{ color: 'var(--ip-blue)' }}>CHENNAI</span>
+                GYM DEMO — <span style={{ color: 'var(--ip-blue)' }}>CHENNAI</span>
               </span>
             </div>
             <p className="text-secondary small mb-3" style={{ maxWidth: 400, lineHeight: 1.65 }}>
@@ -79,7 +79,7 @@ export default function Footer() {
 
         <div className="d-flex flex-column flex-md-row align-items-center justify-content-between pt-3 gap-2 text-center text-md-start">
           <small className="text-secondary">
-            &copy; {new Date().getFullYear()} IRONPULSE FITNESS — CHENNAI. All rights reserved.
+            &copy; {new Date().getFullYear()} GYM DEMO — CHENNAI. All rights reserved.
           </small>
           <small className="fw-semibold text-dark">
             Demo Concept Designed &amp; Developed by Naveen Designs | Contact: 9344896035

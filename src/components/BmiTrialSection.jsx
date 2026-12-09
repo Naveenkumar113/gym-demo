@@ -63,7 +63,7 @@ export default function BmiTrialSection({ onClaimTrial }) {
       onClaimTrial(bmiResult.goal);
     }
     const msg =
-      `Hi IRONPULSE FITNESS CHENNAI! I checked my BMI on your website:\n` +
+      `Hi GYM DEMO — CHENNAI! I checked my BMI on your website:\n` +
       `• Height: ${heightCm} cm\n` +
       `• Weight: ${weightKg} kg\n` +
       `• BMI: ${bmiResult.bmi} (${bmiResult.status})\n` +

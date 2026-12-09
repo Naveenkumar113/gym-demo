@@ -11,7 +11,7 @@ export default function FacilityGallery() {
             <div className="col-lg-7">
               <span className="eyebrow-pill mb-3">
                 <Camera size={14} />
-                <span>Inside IronPulse Velachery</span>
+                <span>Inside Gym Demo Velachery</span>
               </span>
               <h2 className="display-6 fw-bold mb-2">
                 Equipment, Coaching &amp;{' '}

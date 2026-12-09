@@ -7,8 +7,8 @@ import transformationFlexImg from '../assets/images/transformation-flex.jpg';
 import athleteBenchImg from '../assets/images/athlete-bench.jpeg';
 
 export const GYM_CONTACT = {
-  name: 'IRONPULSE FITNESS — CHENNAI',
-  shortName: 'IRONPULSE CHENNAI',
+  name: 'GYM DEMO — CHENNAI',
+  shortName: 'GYM DEMO CHENNAI',
   phoneDisplay: '+91 9344896035',
   phoneRaw: '919344896035',
   telHref: 'tel:+919344896035',
@@ -19,7 +19,7 @@ export const GYM_CONTACT = {
 export const GYM_IMAGES = {
   hero: {
     src: heroImg,
-    alt: 'Member performing dumbbell rows in sunlit IronPulse Chennai strength studio',
+    alt: 'Member performing dumbbell rows in sunlit Gym Demo Chennai strength studio',
     caption: 'Precision Strength Studio — 100 Feet Road, Velachery',
   },
   strength: {
@@ -44,7 +44,7 @@ export const GYM_IMAGES = {
   },
   transformation: {
     src: transformationFlexImg,
-    alt: 'IronPulse athlete showcasing strength transformation',
+    alt: 'Gym Demo athlete showcasing strength transformation',
     caption: '90-Day Body Recomposition & Muscle Gain',
   },
   recoveryBench: {
